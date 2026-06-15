@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://alitaha22-design.github.io/sitemap.xml
